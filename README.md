@@ -1,2 +1,1 @@
 Sejung Kim
-29
